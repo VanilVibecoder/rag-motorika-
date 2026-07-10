@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.python-version
+.venv/
+.env
+
+# n8n / local
+.n8n/
+*.log
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# secrets
+secrets/
+*.key
+*.pem

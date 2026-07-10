@@ -1,0 +1,44 @@
+### Create Qdrant payload indexes
+### Replace {{QDRANT_URL}} and {{QDRANT_API_KEY}}
+
+PUT {{QDRANT_URL}}/collections/motorika_kb_nomic_v2/index
+api-key: {{QDRANT_API_KEY}}
+Content-Type: application/json
+
+{
+  "field_name": "metadata.org_id",
+  "field_schema": "keyword"
+}
+
+###
+
+PUT {{QDRANT_URL}}/collections/motorika_kb_nomic_v2/index
+api-key: {{QDRANT_API_KEY}}
+Content-Type: application/json
+
+{
+  "field_name": "metadata.status",
+  "field_schema": "keyword"
+}
+
+###
+
+PUT {{QDRANT_URL}}/collections/motorika_kb_nomic_v2/index
+api-key: {{QDRANT_API_KEY}}
+Content-Type: application/json
+
+{
+  "field_name": "metadata.source_key",
+  "field_schema": "keyword"
+}
+
+###
+
+PUT {{QDRANT_URL}}/collections/motorika_kb_nomic_v2/index
+api-key: {{QDRANT_API_KEY}}
+Content-Type: application/json
+
+{
+  "field_name": "metadata.category",
+  "field_schema": "keyword"
+}
